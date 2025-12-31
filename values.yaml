@@ -1,5 +1,5 @@
 deployment:
-  imageRepo: joindevops/catalogue
-  imageVersion: v1
+  imageRepo: 262023811106.dkr.ecr.us-east-1.amazonaws.com/roboshop/catalogue
+  imageVersion: IMAGE_VERSION
 service:
   servicePort: 8080 # default value
